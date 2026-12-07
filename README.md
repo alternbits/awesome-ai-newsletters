@@ -83,6 +83,7 @@ For Professionals
 - [True Positive Weekly](https://aiweekly.substack.com/?ref=altern.ai). The most important artificial intelligence and machine learning links of the week.
 - [The AI Evaluation Substack](https://aievaluation.substack.com/). Monthly curated digest of AI evaluation research.
 - [DiamantAI](https://newsletter.diamant-ai.com) - AI engineering newsletter by Nir Diamant with deep-dive tutorials on RAG, AI agents, and LLM engineering, from the author of open-source repos with 80k+ combined GitHub stars.
+- [What's brewing in AI](https://www.whatplugin.ai) - A 5-minute weekly email on the AI models, tools and research that matter at work, for operators building with AI.
 
 
 Policy &amp; Post-AI Society
