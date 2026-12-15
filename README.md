@@ -23,6 +23,7 @@ General
 --------
 
 - [Altern Newsletter](http://newsletter.altern.ai) - Altern AI Newsletter
+- [XNews Daily](https://xnews.xgrowing.ai/daily) - A daily AI news digest with sources and full reporting. Also available in [Chinese](https://xnews.xgrowing.ai/zh/daily) and [Japanese](https://xnews.xgrowing.ai/ja/daily).
 - [AI For Developers](https://aifordevelopers.substack.com) - AI For Developers Newsletter
 - [Super Human](https://www.superhuman.ai/subscribe?ref=altern.ai) - Get the latest AI news, learn must-know AI tools, and keep up with tech news in just 3 minutes a day
 - [There's an AI Newsletter](https://newsletter.theresanai.com) - The Best AI Newsletter
