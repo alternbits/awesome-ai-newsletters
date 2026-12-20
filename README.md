@@ -88,3 +88,4 @@ For Professionals
 Policy &amp; Post-AI Society
 --------
 * [Road to Artificia](http://roadtoartificia.com/?ref=altern.ai) - a newsletter about discovering the principles of societies, post‑AI
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
