@@ -94,6 +94,7 @@ For Professionals
 - [Ahead of AI](https://magazine.sebastianraschka.com/) - Sebastian Raschka's deeply technical deep dives on LLM architectures, training, and research.
 - [Interconnects](https://www.interconnects.ai/) - Nathan Lambert's essays and model reviews on how frontier and open models are trained.
 - [ELECTE Newsletter](https://newsletter.electe.net/) - Weekly analysis on AI, financial forecasting, and technology strategy for European business leaders.
+- [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines.
 
 
 Policy &amp; Post-AI Society
