@@ -52,6 +52,7 @@ General
 - [Harshith's Newsletter](https://www.harshith.com/newsletter) - Practical field notes from real AI consulting, training, workflow, and agent builds.
 - [Agentique](https://agentique.ch) - Weekly AI news digest for developers, curated from 150+ sources by an LLM pipeline that scores, categorizes and tags every article.
 - [PastAGI Weekly](https://pastagi.com/) - Practical AI for builders: weekly guides, honest tool reviews, and serving-cost audits from the PastAGI team.
+- [AI Tools Radar](https://aitoolsradar.com/en/newsletter) - Daily AI industry briefing covering models, products, chips, cloud, data centers, robotics, security, regulation, and AI tools.
 
 
 AI Tools
