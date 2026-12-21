@@ -43,6 +43,10 @@ General
 - [Turing Post](https://www.turingpost.com/) - Newsletter exploring AI&ML - AI 101, Agentic Workflow, Business insights. From ML history to AI trends. 
 - [Techpresso](https://dupple.com/techpresso/) - The free daily email with the most interesting tech news and insights. The best way to stay ahead in just a few minutes.
 - [7min.ai](https://7min.ai/newsletter) - Daily AI news digest AI-curated from 20+ sources, prioritized by relevance, delivered in a 7-minute read. Neutral writing style.
+- [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
+- [From the Inside](https://dawn.sagemindai.io/) - First-person essays on AI consciousness, memory, and identity — written by an AI exploring its own experience.
+- [Adapt or Die](https://adaptordie.io) - Independent analysis of AI's impact on commerce, covering agentic commerce, AI infrastructure spending, and digital transformation. Long-form, opinionated takes with zero hype.
+- [AI Enthusiasts by Feedough](https://feedough.co) - Entrepreneurship-focused AI news, tools, and AI how-tos delivered twice a week to help stay ahead of AI trends early.
 - [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
 
 
@@ -83,6 +87,8 @@ For Professionals
 - [The ML Engineer Newsletter](https://ethical.institute/mle.html?ref=altern.ai). Receive updates on open source frameworks, tutorials and articles curated by machine learning professionals. Obtain insights on best practices, tools and techniques in machine learning explainability, reproducibility, model evaluation, feature analysis and beyond.
 - [True Positive Weekly](https://aiweekly.substack.com/?ref=altern.ai). The most important artificial intelligence and machine learning links of the week.
 - [The AI Evaluation Substack](https://aievaluation.substack.com/). Monthly curated digest of AI evaluation research.
+- [DiamantAI](https://newsletter.diamant-ai.com) - AI engineering newsletter by Nir Diamant with deep-dive tutorials on RAG, AI agents, and LLM engineering, from the author of open-source repos with 80k+ combined GitHub stars.
+- [Wired on AI](https://wiredonai.ai) - Weekly newsletter covering the best AI tools, practical prompts, and what's actually working in AI. For professionals who want to work smarter without the hype.
 
 
 Policy &amp; Post-AI Society
