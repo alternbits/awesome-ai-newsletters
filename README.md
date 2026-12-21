@@ -62,6 +62,7 @@ General
 - [Agents Daily](https://daily.rclabs.in) - Daily edited AI news brief, plus source-linked model/price, benchmark and funding trackers.
 - [Upcurrent](https://upcurrent.dev) - Free daily 7am email with the 5 fastest-rising AI repos, models and papers, plus new free AI models.
 - [topfold](https://topfold.fyi/) - A daily brief for AI engineers: the 3-5 stories that change what you build, with why they matter and whether to act now.
+- [Executive AI by technic.dev](https://technic.dev/ai/) - A free five-minute daily AI briefing for people who decide about AI, every claim linked to its source, plus trackers of AI vendor changes and AI rules.
 
 
 AI Tools
