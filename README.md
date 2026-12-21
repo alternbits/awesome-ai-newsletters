@@ -93,6 +93,7 @@ For Professionals
 - [Chain of Thought](https://newsletter.chainofthought.show/) - AI engineering interviews and writeups on agents, evals, and LLMOps from podcast host Conor Bronsdon.
 - [Ahead of AI](https://magazine.sebastianraschka.com/) - Sebastian Raschka's deeply technical deep dives on LLM architectures, training, and research.
 - [Interconnects](https://www.interconnects.ai/) - Nathan Lambert's essays and model reviews on how frontier and open models are trained.
+- [ELECTE Newsletter](https://newsletter.electe.net/) - Weekly analysis on AI, financial forecasting, and technology strategy for European business leaders.
 
 
 Policy &amp; Post-AI Society
