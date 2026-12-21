@@ -109,6 +109,7 @@ For Professionals
 - [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines.
 - [Siteefy Newsletter](https://newsletter.siteefy.com/) - News and analysis about AI and technology for people who build products.
 - [The AI Till](https://theaitill.com/issues/) - A free weekday email on practical AI tools for UK small businesses and tradespeople, with what each tool costs and a source for every item.
+- [Agents Finance](https://agentsfinance.io/#inicio-newsletter) - Weekly real cases of AI agents in accounting, FP&A and ERPs, each with its source and evidence level.
 
 
 Policy &amp; Post-AI Society
