@@ -22,6 +22,7 @@ A curated list of top best AI Related Newsletters and ai agents newsletters.
 General
 --------
 
+- [Agent Brief](https://doctoryi.github.io/agent-brief/) - Five concrete things for people building LLM agents; daily, sourced from Hacker News and arXiv.
 - [Altern Newsletter](http://newsletter.altern.ai) - Altern AI Newsletter
 - [AI For Developers](https://aifordevelopers.substack.com) - AI For Developers Newsletter
 - [Super Human](https://www.superhuman.ai/subscribe?ref=altern.ai) - Get the latest AI news, learn must-know AI tools, and keep up with tech news in just 3 minutes a day
