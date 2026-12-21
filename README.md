@@ -23,7 +23,6 @@ General
 --------
 
 - [Altern Newsletter](http://newsletter.altern.ai) - Altern AI Newsletter
-- [Ultrathink](https://ai-morning-report-landing.vercel.app) - Daily Korean AI newsletter for non-developers: the 7 stories that actually change your tools, costs, and workflow, in a 5-minute read
 - [AI For Developers](https://aifordevelopers.substack.com) - AI For Developers Newsletter
 - [Super Human](https://www.superhuman.ai/subscribe?ref=altern.ai) - Get the latest AI news, learn must-know AI tools, and keep up with tech news in just 3 minutes a day
 - [There's an AI Newsletter](https://newsletter.theresanai.com) - The Best AI Newsletter
@@ -44,11 +43,12 @@ General
 - [Turing Post](https://www.turingpost.com/) - Newsletter exploring AI&ML - AI 101, Agentic Workflow, Business insights. From ML history to AI trends. 
 - [Techpresso](https://dupple.com/techpresso/) - The free daily email with the most interesting tech news and insights. The best way to stay ahead in just a few minutes.
 - [7min.ai](https://7min.ai/newsletter) - Daily AI news digest AI-curated from 20+ sources, prioritized by relevance, delivered in a 7-minute read. Neutral writing style.
-- [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
-- [From the Inside](https://dawn.sagemindai.io/) - First-person essays on AI consciousness, memory, and identity — written by an AI exploring its own experience.
 - [Adapt or Die](https://adaptordie.io) - Independent analysis of AI's impact on commerce, covering agentic commerce, AI infrastructure spending, and digital transformation. Long-form, opinionated takes with zero hype.
+- [From the Inside](https://dawn.sagemindai.io/) - First-person essays on AI consciousness, memory, and identity - written by an AI exploring its own experience.
+- [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
 - [AI Enthusiasts by Feedough](https://feedough.co) - Entrepreneurship-focused AI news, tools, and AI how-tos delivered twice a week to help stay ahead of AI trends early.
 - [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
+- [Ultrathink](https://ultrathink.kr/) - Daily Korean AI newsletter for non-developers: the 7 stories that actually change your tools, costs, and workflow, in a 5-minute read
 
 
 AI Tools
