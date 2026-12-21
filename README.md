@@ -59,6 +59,7 @@ General
 - [Agent Cookbook](https://agentcookbook.dev/updates) - A free weekly newsletter of real AI agent setups people made money with.
 - [Agent Stack Weekly](https://agentstackwatch.com/newsletter/) - Free weekly email from AgentStackWatch on AI agents: what shipped, what broke and what got cheaper, plus hands-on agent tests. Every fact links to its source.
 - [Real Alpha](https://realalpha.app/subscribe) - The best minutes from the week's long interviews with the people building AI, each playing from the right second. Wednesdays and Saturdays.
+- [Agents Daily](https://daily.rclabs.in) - Daily edited AI news brief, plus source-linked model/price, benchmark and funding trackers.
 
 
 AI Tools
