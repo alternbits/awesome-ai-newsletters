@@ -73,6 +73,7 @@ AI Tools
 - [sAIgnals](https://saignals.buzz/newsletter) - A source-backed newsletter tracking high-signal updates across AI coding tools.
 - [Devtoolwatch](https://www.devtoolwatch.com/) - A free Monday email ranking AI developer tools (coding agents, MCP servers, agent frameworks, evals) by new GitHub stars and npm/PyPI download growth, with every number linked to its source.
 - [Agentic Weekly](https://theagenticweekly.com/newsletter) - A free Monday email on the week's AI agent and coding tool releases, with an update, try or skip call and a source for each, then five use cases with prompts you can paste.
+- [The Plug Weekly](https://theplugweekly.com/) - Free weekly newsletter covering new and notable MCP servers, developer tools, and AI agent workflows.
 
 Marketing
 ==========
