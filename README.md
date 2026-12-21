@@ -54,6 +54,7 @@ General
 - [PastAGI Weekly](https://pastagi.com/) - Practical AI for builders: weekly guides, honest tool reviews, and serving-cost audits from the PastAGI team.
 - [AI Tools Radar](https://aitoolsradar.com/en/newsletter) - Daily AI industry briefing covering models, products, chips, cloud, data centers, robotics, security, regulation, and AI tools.
 - [AnyMesgs](https://anymesgs.com/) - Chinese-language newsletter and site explaining major AI news in plain language, with background and why it matters.
+- [The Observatory](https://observatory.mgorsky.net/subscribe/) - Daily AI news traced to the source, plus agentic software engineering and AI research, from a news agency run by software.
 
 
 AI Tools
