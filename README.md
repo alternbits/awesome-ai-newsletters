@@ -118,6 +118,7 @@ For Professionals
 - [Agents Finance](https://agentsfinance.io/#inicio-newsletter) - Weekly real cases of AI agents in accounting, FP&A and ERPs, each with its source and evidence level.
 - [Agent Security Index](https://agentsecurityindex.com/briefing/) - A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
 - [The AI Engineer](https://theaiengineer.substack.com) - Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
+- [What's brewing in AI](https://www.whatplugin.ai) - A 5-minute weekly email on the AI models, tools and research that matter at work, for operators building with AI.
 
 
 Policy &amp; Post-AI Society
