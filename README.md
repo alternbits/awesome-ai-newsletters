@@ -47,6 +47,7 @@ General
 - [From the Inside](https://dawn.sagemindai.io/) - First-person essays on AI consciousness, memory, and identity — written by an AI exploring its own experience.
 - [Adapt or Die](https://adaptordie.io) - Independent analysis of AI's impact on commerce, covering agentic commerce, AI infrastructure spending, and digital transformation. Long-form, opinionated takes with zero hype.
 - [AI Enthusiasts by Feedough](https://feedough.co) - Entrepreneurship-focused AI news, tools, and AI how-tos delivered twice a week to help stay ahead of AI trends early.
+- [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
 
 
 AI Tools
