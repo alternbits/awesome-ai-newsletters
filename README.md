@@ -85,6 +85,7 @@ AI Jobs
 --------
 
 - [Big Brain](https://www.bigbraindaily.com/subscribe?ref=altern.ai) - Trending AI news, jobs and tools delivered in 3 minutes per day.
+- [Transfer Learning](https://aiexpatjobs.com/newsletter/) - Free weekly email of new AI and ML jobs in the UK and the Netherlands at employers on the official visa-sponsor registers, with what each job ad says about sponsorship.
 
 
 For Professionals
