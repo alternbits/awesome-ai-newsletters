@@ -56,6 +56,7 @@ General
 - [AnyMesgs](https://anymesgs.com/) - Chinese-language newsletter and site explaining major AI news in plain language, with background and why it matters.
 - [The Observatory](https://observatory.mgorsky.net/subscribe/) - Daily AI news traced to the source, plus agentic software engineering and AI research, from a news agency run by software.
 - [ai5nines](https://ai5nines.com/about) - A log signal/noise ratio newsletter focused on AI reliability, safety, and security curated and summarized by a senior technologist.
+- [Agent Cookbook](https://agentcookbook.dev/updates) - A free weekly newsletter of real AI agent setups people made money with.
 
 
 AI Tools
