@@ -49,6 +49,7 @@ General
 - [AI Enthusiasts by Feedough](https://feedough.co) - Entrepreneurship-focused AI news, tools, and AI how-tos delivered twice a week to help stay ahead of AI trends early.
 - [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
 - [Ultrathink](https://ultrathink.kr/) - Daily Korean AI newsletter for non-developers: the 7 stories that actually change your tools, costs, and workflow, in a 5-minute read
+- [Harshith's Newsletter](https://www.harshith.com/newsletter) - Practical field notes from real AI consulting, training, workflow, and agent builds.
 
 
 AI Tools
