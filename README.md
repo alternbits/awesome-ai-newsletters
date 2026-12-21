@@ -104,6 +104,7 @@ For Professionals
 - [ELECTE Newsletter](https://newsletter.electe.net/) - Weekly analysis on AI, financial forecasting, and technology strategy for European business leaders.
 - [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines.
 - [Siteefy Newsletter](https://newsletter.siteefy.com/) - News and analysis about AI and technology for people who build products.
+- [The AI Till](https://theaitill.com/issues/) - A free weekday email on practical AI tools for UK small businesses and tradespeople, with what each tool costs and a source for every item.
 
 
 Policy &amp; Post-AI Society
