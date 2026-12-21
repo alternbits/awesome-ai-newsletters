@@ -90,6 +90,9 @@ For Professionals
 - [DiamantAI](https://newsletter.diamant-ai.com) - AI engineering newsletter by Nir Diamant with deep-dive tutorials on RAG, AI agents, and LLM engineering, from the author of open-source repos with 80k+ combined GitHub stars.
 - [Wired on AI](https://wiredonai.ai) - Weekly newsletter covering the best AI tools, practical prompts, and what's actually working in AI. For professionals who want to work smarter without the hype.
 - [DevAI Semanal](https://devaisemanal.com) - Weekly Spanish-language newsletter about AI developer tools (Claude Code, Cursor, Copilot, MCP servers).
+- [Chain of Thought](https://newsletter.chainofthought.show/) - AI engineering interviews and writeups on agents, evals, and LLMOps from podcast host Conor Bronsdon.
+- [Ahead of AI](https://magazine.sebastianraschka.com/) - Sebastian Raschka's deeply technical deep dives on LLM architectures, training, and research.
+- [Interconnects](https://www.interconnects.ai/) - Nathan Lambert's essays and model reviews on how frontier and open models are trained.
 
 
 Policy &amp; Post-AI Society
