@@ -57,6 +57,7 @@ General
 - [The Observatory](https://observatory.mgorsky.net/subscribe/) - Daily AI news traced to the source, plus agentic software engineering and AI research, from a news agency run by software.
 - [ai5nines](https://ai5nines.com/about) - A log signal/noise ratio newsletter focused on AI reliability, safety, and security curated and summarized by a senior technologist.
 - [Agent Cookbook](https://agentcookbook.dev/updates) - A free weekly newsletter of real AI agent setups people made money with.
+- [Agent Stack Weekly](https://agentstackwatch.com/newsletter/) - Free weekly email from AgentStackWatch on AI agents: what shipped, what broke and what got cheaper, plus hands-on agent tests. Every fact links to its source.
 
 
 AI Tools
