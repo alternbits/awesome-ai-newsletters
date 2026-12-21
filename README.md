@@ -89,6 +89,7 @@ For Professionals
 - [The AI Evaluation Substack](https://aievaluation.substack.com/). Monthly curated digest of AI evaluation research.
 - [DiamantAI](https://newsletter.diamant-ai.com) - AI engineering newsletter by Nir Diamant with deep-dive tutorials on RAG, AI agents, and LLM engineering, from the author of open-source repos with 80k+ combined GitHub stars.
 - [Wired on AI](https://wiredonai.ai) - Weekly newsletter covering the best AI tools, practical prompts, and what's actually working in AI. For professionals who want to work smarter without the hype.
+- [DevAI Semanal](https://devaisemanal.com) - Weekly Spanish-language newsletter about AI developer tools (Claude Code, Cursor, Copilot, MCP servers).
 
 
 Policy &amp; Post-AI Society
