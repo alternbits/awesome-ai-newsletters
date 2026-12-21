@@ -50,6 +50,7 @@ General
 - [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
 - [Ultrathink](https://ultrathink.kr/) - Daily Korean AI newsletter for non-developers: the 7 stories that actually change your tools, costs, and workflow, in a 5-minute read
 - [Harshith's Newsletter](https://www.harshith.com/newsletter) - Practical field notes from real AI consulting, training, workflow, and agent builds.
+- [Agentique](https://agentique.ch) - Weekly AI news digest for developers, curated from 150+ sources by an LLM pipeline that scores, categorizes and tags every article.
 
 
 AI Tools
