@@ -43,6 +43,14 @@ General
 - [Turing Post](https://www.turingpost.com/) - Newsletter exploring AI&ML - AI 101, Agentic Workflow, Business insights. From ML history to AI trends. 
 - [Techpresso](https://dupple.com/techpresso/) - The free daily email with the most interesting tech news and insights. The best way to stay ahead in just a few minutes.
 - [7min.ai](https://7min.ai/newsletter) - Daily AI news digest AI-curated from 20+ sources, prioritized by relevance, delivered in a 7-minute read. Neutral writing style.
+- [Adapt or Die](https://adaptordie.io) - Independent analysis of AI's impact on commerce, covering agentic commerce, AI infrastructure spending, and digital transformation. Long-form, opinionated takes with zero hype.
+- [From the Inside](https://dawn.sagemindai.io/) - First-person essays on AI consciousness, memory, and identity - written by an AI exploring its own experience.
+- [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
+- [AI Enthusiasts by Feedough](https://feedough.co) - Entrepreneurship-focused AI news, tools, and AI how-tos delivered twice a week to help stay ahead of AI trends early.
+- [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
+- [Ultrathink](https://ultrathink.kr/) - Daily Korean AI newsletter for non-developers: the 7 stories that actually change your tools, costs, and workflow, in a 5-minute read
+- [Harshith's Newsletter](https://www.harshith.com/newsletter) - Practical field notes from real AI consulting, training, workflow, and agent builds.
+- [Agentique](https://agentique.ch) - Weekly AI news digest for developers, curated from 150+ sources by an LLM pipeline that scores, categorizes and tags every article.
 
 
 AI Tools
@@ -50,6 +58,7 @@ AI Tools
 
 - [Altern AI Tools Newsletter](https://alternainewsletter.substack.com/s/ai-tools) - Find Cool AI Tools by Altern
 - [Augmented Coding Weekly](https://colineberhardt.github.io/augmented-coding-weekly/) - A look at the latest news about AI and developer tools, with a focus on how it is changing the software industry.
+- [sAIgnals](https://saignals.buzz/newsletter) - A source-backed newsletter tracking high-signal updates across AI coding tools.
 
 Marketing
 ==========
@@ -83,6 +92,13 @@ For Professionals
 - [True Positive Weekly](https://aiweekly.substack.com/?ref=altern.ai). The most important artificial intelligence and machine learning links of the week.
 - [The AI Evaluation Substack](https://aievaluation.substack.com/). Monthly curated digest of AI evaluation research.
 - [DiamantAI](https://newsletter.diamant-ai.com) - AI engineering newsletter by Nir Diamant with deep-dive tutorials on RAG, AI agents, and LLM engineering, from the author of open-source repos with 80k+ combined GitHub stars.
+- [Wired on AI](https://wiredonai.ai) - Weekly newsletter covering the best AI tools, practical prompts, and what's actually working in AI. For professionals who want to work smarter without the hype.
+- [DevAI Semanal](https://devaisemanal.com) - Weekly Spanish-language newsletter about AI developer tools (Claude Code, Cursor, Copilot, MCP servers).
+- [Chain of Thought](https://newsletter.chainofthought.show/) - AI engineering interviews and writeups on agents, evals, and LLMOps from podcast host Conor Bronsdon.
+- [Ahead of AI](https://magazine.sebastianraschka.com/) - Sebastian Raschka's deeply technical deep dives on LLM architectures, training, and research.
+- [Interconnects](https://www.interconnects.ai/) - Nathan Lambert's essays and model reviews on how frontier and open models are trained.
+- [ELECTE Newsletter](https://newsletter.electe.net/) - Weekly analysis on AI, financial forecasting, and technology strategy for European business leaders.
+- [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines.
 - [Siteefy Newsletter](https://newsletter.siteefy.com/) - News and analysis about AI and technology for people who build products.
 
 
