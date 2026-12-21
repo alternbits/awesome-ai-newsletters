@@ -116,6 +116,7 @@ For Professionals
 - [The AI Till](https://theaitill.com/issues/) - A free weekday email on practical AI tools for UK small businesses and tradespeople, with what each tool costs and a source for every item.
 - [Agents Finance](https://agentsfinance.io/#inicio-newsletter) - Weekly real cases of AI agents in accounting, FP&A and ERPs, each with its source and evidence level.
 - [Agent Security Index](https://agentsecurityindex.com/briefing/) - A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
+- [The AI Engineer](https://theaiengineer.substack.com) - Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
 
 
 Policy &amp; Post-AI Society
