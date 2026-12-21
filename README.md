@@ -43,6 +43,23 @@ General
 - [Turing Post](https://www.turingpost.com/) - Newsletter exploring AI&ML - AI 101, Agentic Workflow, Business insights. From ML history to AI trends. 
 - [Techpresso](https://dupple.com/techpresso/) - The free daily email with the most interesting tech news and insights. The best way to stay ahead in just a few minutes.
 - [7min.ai](https://7min.ai/newsletter) - Daily AI news digest AI-curated from 20+ sources, prioritized by relevance, delivered in a 7-minute read. Neutral writing style.
+- [Adapt or Die](https://adaptordie.io) - Independent analysis of AI's impact on commerce, covering agentic commerce, AI infrastructure spending, and digital transformation. Long-form, opinionated takes with zero hype.
+- [From the Inside](https://dawn.sagemindai.io/) - First-person essays on AI consciousness, memory, and identity - written by an AI exploring its own experience.
+- [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
+- [AI Enthusiasts by Feedough](https://feedough.co) - Entrepreneurship-focused AI news, tools, and AI how-tos delivered twice a week to help stay ahead of AI trends early.
+- [Creative AI News](https://www.creativeainews.com) - Weekly AI tools and workflows for every working creator: image, video, audio, 3D, and code.
+- [Ultrathink](https://ultrathink.kr/) - Daily Korean AI newsletter for non-developers: the 7 stories that actually change your tools, costs, and workflow, in a 5-minute read
+- [Harshith's Newsletter](https://www.harshith.com/newsletter) - Practical field notes from real AI consulting, training, workflow, and agent builds.
+- [Agentique](https://agentique.ch) - Weekly AI news digest for developers, curated from 150+ sources by an LLM pipeline that scores, categorizes and tags every article.
+- [PastAGI Weekly](https://pastagi.com/) - Practical AI for builders: weekly guides, honest tool reviews, and serving-cost audits from the PastAGI team.
+- [AI Tools Radar](https://aitoolsradar.com/en/newsletter) - Daily AI industry briefing covering models, products, chips, cloud, data centers, robotics, security, regulation, and AI tools.
+- [AnyMesgs](https://anymesgs.com/) - Chinese-language newsletter and site explaining major AI news in plain language, with background and why it matters.
+- [The Observatory](https://observatory.mgorsky.net/subscribe/) - Daily AI news traced to the source, plus agentic software engineering and AI research, from a news agency run by software.
+- [ai5nines](https://ai5nines.com/about) - A log signal/noise ratio newsletter focused on AI reliability, safety, and security curated and summarized by a senior technologist.
+- [Agent Cookbook](https://agentcookbook.dev/updates) - A free weekly newsletter of real AI agent setups people made money with.
+- [Agent Stack Weekly](https://agentstackwatch.com/newsletter/) - Free weekly email from AgentStackWatch on AI agents: what shipped, what broke and what got cheaper, plus hands-on agent tests. Every fact links to its source.
+- [Real Alpha](https://realalpha.app/subscribe) - The best minutes from the week's long interviews with the people building AI, each playing from the right second. Wednesdays and Saturdays.
+- [Agents Daily](https://daily.rclabs.in) - Daily edited AI news brief, plus source-linked model/price, benchmark and funding trackers.
 
 
 AI Tools
@@ -50,6 +67,9 @@ AI Tools
 
 - [Altern AI Tools Newsletter](https://alternainewsletter.substack.com/s/ai-tools) - Find Cool AI Tools by Altern
 - [Augmented Coding Weekly](https://colineberhardt.github.io/augmented-coding-weekly/) - A look at the latest news about AI and developer tools, with a focus on how it is changing the software industry.
+- [sAIgnals](https://saignals.buzz/newsletter) - A source-backed newsletter tracking high-signal updates across AI coding tools.
+- [Devtoolwatch](https://www.devtoolwatch.com/) - A free Monday email ranking AI developer tools (coding agents, MCP servers, agent frameworks, evals) by new GitHub stars and npm/PyPI download growth, with every number linked to its source.
+- [Agentic Weekly](https://theagenticweekly.com/newsletter) - A free Monday email on the week's AI agent and coding tool releases, with an update, try or skip call and a source for each, then five use cases with prompts you can paste.
 
 Marketing
 ==========
@@ -68,6 +88,7 @@ AI Jobs
 --------
 
 - [Big Brain](https://www.bigbraindaily.com/subscribe?ref=altern.ai) - Trending AI news, jobs and tools delivered in 3 minutes per day.
+- [Transfer Learning](https://aiexpatjobs.com/newsletter/) - Free weekly email of new AI and ML jobs in the UK and the Netherlands at employers on the official visa-sponsor registers, with what each job ad says about sponsorship.
 
 
 For Professionals
@@ -83,6 +104,16 @@ For Professionals
 - [True Positive Weekly](https://aiweekly.substack.com/?ref=altern.ai). The most important artificial intelligence and machine learning links of the week.
 - [The AI Evaluation Substack](https://aievaluation.substack.com/). Monthly curated digest of AI evaluation research.
 - [DiamantAI](https://newsletter.diamant-ai.com) - AI engineering newsletter by Nir Diamant with deep-dive tutorials on RAG, AI agents, and LLM engineering, from the author of open-source repos with 80k+ combined GitHub stars.
+- [Wired on AI](https://wiredonai.ai) - Weekly newsletter covering the best AI tools, practical prompts, and what's actually working in AI. For professionals who want to work smarter without the hype.
+- [DevAI Semanal](https://devaisemanal.com) - Weekly Spanish-language newsletter about AI developer tools (Claude Code, Cursor, Copilot, MCP servers).
+- [Chain of Thought](https://newsletter.chainofthought.show/) - AI engineering interviews and writeups on agents, evals, and LLMOps from podcast host Conor Bronsdon.
+- [Ahead of AI](https://magazine.sebastianraschka.com/) - Sebastian Raschka's deeply technical deep dives on LLM architectures, training, and research.
+- [Interconnects](https://www.interconnects.ai/) - Nathan Lambert's essays and model reviews on how frontier and open models are trained.
+- [ELECTE Newsletter](https://newsletter.electe.net/) - Weekly analysis on AI, financial forecasting, and technology strategy for European business leaders.
+- [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge) - Weekly briefing on AI agents and enterprise automation: real deployments, funding, security disclosures, and the adoption data behind the headlines.
+- [Siteefy Newsletter](https://newsletter.siteefy.com/) - News and analysis about AI and technology for people who build products.
+- [The AI Till](https://theaitill.com/issues/) - A free weekday email on practical AI tools for UK small businesses and tradespeople, with what each tool costs and a source for every item.
+- [Agents Finance](https://agentsfinance.io/#inicio-newsletter) - Weekly real cases of AI agents in accounting, FP&A and ERPs, each with its source and evidence level.
 - [Agent Security Index](https://agentsecurityindex.com/briefing/) - A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
 
 
