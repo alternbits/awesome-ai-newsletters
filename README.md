@@ -65,6 +65,8 @@ General
 - [Executive AI by technic.dev](https://technic.dev/ai/) - A free five-minute daily AI briefing for people who decide about AI, every claim linked to its source, plus trackers of AI vendor changes and AI rules.
 
 
+-[DiMing AI Daily](https://hi.superai.sbs/daily/)- A Chinese-language daily AI briefing: model releases, price changes and tool updates, with sources and an editor's take. Free via RSS and email.
+
 AI Tools
 =========
 
