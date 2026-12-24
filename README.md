@@ -79,6 +79,7 @@ Marketing
 ==========
 
 - [The Marketing Newsletter](http://themarketingnewsletter.org) - Ideas to help marketers and creators grow faster and work smarter
+- [AI SEO Lab Notes](https://read.aiseolabnotes.com/) - What one site's own logs show about how ChatGPT, Claude and Google's AI read websites, failed tests included.
 
 
 Prompts
