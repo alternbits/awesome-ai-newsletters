@@ -65,6 +65,8 @@ General
 - [Executive AI by technic.dev](https://technic.dev/ai/) - A free five-minute daily AI briefing for people who decide about AI, every claim linked to its source, plus trackers of AI vendor changes and AI rules.
 
 
+- [中文出海周刊 (Chinese AI Products Going Global Weekly)](https://worthit.cv/weekly/) - Free Chinese-language weekly tracking Chinese AI products going global, with 600 verified entries updated about every 2 hours.
+
 AI Tools
 =========
 
