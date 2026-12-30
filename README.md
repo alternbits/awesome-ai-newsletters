@@ -121,6 +121,7 @@ For Professionals
 - [Agent Security Index](https://agentsecurityindex.com/briefing/) - A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
 - [The AI Engineer](https://theaiengineer.substack.com) - Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
 - [What's brewing in AI](https://www.whatplugin.ai) - A 5-minute weekly email on the AI models, tools and research that matter at work, for operators building with AI.
+- [Working Theory](https://newsletter.depot.dev/) - Essays by Depot's engineers on building software with AI agents, CI, infrastructure and security, about one a month.
 
 
 Policy &amp; Post-AI Society
