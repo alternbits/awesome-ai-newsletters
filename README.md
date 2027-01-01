@@ -16,6 +16,7 @@ A curated list of top best AI Related Newsletters and ai agents newsletters.
 - [AI Directories](https://github.com/best-of-ai/ai-directories)
 - [AI Agents Directories](https://github.com/alternbits/awesome-ai-agents-directories)
 - [Marketing Newsletters](https://github.com/marketingtoolslist/awesome-marketing-newsletters)
+- [Newsletter PDF Downloader](https://neocortexai.in/newsletter-pdf-downloader) - Chrome extension to export Substack, Medium, Beehiiv, Ghost, and Patreon newsletters to clean PDF, Markdown, or JSON locally.
 
 
 
