@@ -121,6 +121,7 @@ For Professionals
 - [Agent Security Index](https://agentsecurityindex.com/briefing/) - A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
 - [The AI Engineer](https://theaiengineer.substack.com) - Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
 - [What's brewing in AI](https://www.whatplugin.ai) - A 5-minute weekly email on the AI models, tools and research that matter at work, for operators building with AI.
+- [Global AI Times](https://theglobalaitimes.com/en/) - Daily bilingual (EN/ZH) primary-source briefing on frontier AI models, semiconductor export controls, AI infrastructure CapEx, and open-weight multi-chip stacks, paired with a searchable 321-entry AI chips tracker and free UTF-8 CSV.
 
 
 Policy &amp; Post-AI Society
